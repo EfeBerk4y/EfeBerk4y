@@ -6,18 +6,16 @@
   <a href="mailto:info@efeberkayalan.com"><img src="assets/b-mail.svg" height="56" alt="info@efeberkayalan.com"></a>
 </p>
 
-<img src="assets/about.svg" width="100%" alt="About: software developer in Samsun, at Jetkolay Bilişim, studying at Atatürk University. 3 years, 14 live projects, 10+ sectors, building since 2023.">
+<img src="assets/about.svg" width="100%" alt="About: software developer in Samsun, at Jetkolay Bilişim, studying at Atatürk University. 3 years, 14 projects, 10+ sectors, building since 2023.">
 
 <img src="assets/experience.svg" width="100%" alt="Experience: Jetkolay Bilişim (2024 — now), Atatürk University (2024 — ongoing), Teknovasya Yazılım (Jun — Oct 2024), Kayrasoft Yazılım (2023).">
 
 <img src="assets/work-head.svg" width="100%" alt="Live work">
 
 <p align="center">
-  <a href="https://klinikonam.com"><img src="assets/p-klinikonam.svg" width="49%" alt="Klinik Onam — klinikonam.com"></a>
   <a href="https://mukellefportal.com"><img src="assets/p-mukellefportal.svg" width="49%" alt="Mükellef Portal — mukellefportal.com"></a>
   <a href="https://samsuneimzaofisi.com"><img src="assets/p-eimza.svg" width="49%" alt="Samsun E-İmza Ofisi — samsuneimzaofisi.com"></a>
   <a href="https://jetkolay.com"><img src="assets/p-jetkolay.svg" width="49%" alt="Jetkolay Bilişim — jetkolay.com"></a>
-  <a href="https://busumuhendislik.com"><img src="assets/p-busu.svg" width="49%" alt="Busu Mühendislik — busumuhendislik.com"></a>
   <a href="https://www.hizirgundogdu.com.tr"><img src="assets/p-hizir.svg" width="49%" alt="Hızır Gündoğdu — hizirgundogdu.com.tr"></a>
   <a href="https://mazotcum.com.tr"><img src="assets/p-mazotcum.svg" width="49%" alt="Mazotcum — mazotcum.com.tr"></a>
   <a href="https://efeberkayalan.com"><img src="assets/p-more.svg" width="49%" alt="More work on efeberkayalan.com"></a>
